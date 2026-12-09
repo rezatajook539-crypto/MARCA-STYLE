@@ -5,7 +5,7 @@ window.PRODUCTS = {
   'red-plaid-shirt': {
     name: 'Red Plaid Overshirt',
     price: 312,
-    images: ['../pic/red-plaid1.png', '../pic/red-plaid2.png', '../pic/red-plaid3.png'],
+    images: ['../pic/optimized/red-plaid1.webp', '../pic/optimized/red-plaid2.webp', '../pic/optimized/red-plaid3.webp'],
     description: 'A warm flannel overshirt in a bold red and black check. Two chest pockets and a relaxed cut make it easy to wear open over a plain tee.',
     details: [['Material', 'SAMPLE: brushed cotton flannel'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Red plaid overshirt', 'White basic tee', 'Black wide trousers'],
@@ -20,7 +20,7 @@ window.PRODUCTS = {
   'beige-boucle-shirt': {
     name: 'Beige Boucle Overshirt',
     price: 298,
-    images: ['../pic/beige-boucle1.png', '../pic/beige-boucle2.png', '../pic/beige-boucle3.png'],
+    images: ['../pic/optimized/beige-boucle1.webp', '../pic/optimized/beige-boucle2.webp', '../pic/optimized/beige-boucle3.webp'],
     description: 'A soft textured overshirt in warm beige. The boucle surface adds depth, and the large patch pockets keep the look casual and clean.',
     details: [['Material', 'SAMPLE: boucle wool blend'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: dry clean only']],
     set: ['Beige boucle overshirt', 'Black washed jeans'],
@@ -35,7 +35,7 @@ window.PRODUCTS = {
   'navy-overshirt': {
     name: 'Navy Overshirt',
     price: 305,
-    images: ['../pic/navy-overshirt1.png'],
+    images: ['../pic/optimized/navy-overshirt1.webp'],
     description: 'A heavyweight navy overshirt with two large chest pockets and a spread collar. Works as a light jacket or a layering piece.',
     details: [['Material', 'SAMPLE: wool blend'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: dry clean only']],
     set: ['Navy overshirt', 'White tee', 'Cream drawstring trousers'],
@@ -50,7 +50,7 @@ window.PRODUCTS = {
   'leather-jacket': {
     name: 'Black Leather Jacket',
     price: 420,
-    images: ['../pic/leather1.png'],
+    images: ['../pic/optimized/leather1.webp'],
     description: 'A sharp black bomber-style jacket with a snap front and ribbed hem. Dress it up with a shirt and tie or keep it casual.',
     details: [['Material', 'SAMPLE: faux leather'], ['Fit', 'Regular'], ['Care', 'SAMPLE: wipe clean with a damp cloth']],
     set: ['Black leather jacket', 'White shirt and black tie', 'Cream trousers'],
@@ -65,7 +65,7 @@ window.PRODUCTS = {
   'denim-jacket': {
     name: 'Light Blue Denim Jacket',
     price: 285,
-    images: ['../pic/denim1.png'],
+    images: ['../pic/optimized/denim1.webp'],
     description: 'A classic light-wash denim jacket with chest pockets and light distressing. Layers well over a hoodie.',
     details: [['Material', 'SAMPLE: 100% cotton denim'], ['Fit', 'Regular'], ['Care', 'SAMPLE: machine wash cold, inside out']],
     set: ['Denim jacket', 'White hoodie', 'Cream trousers'],
@@ -80,7 +80,7 @@ window.PRODUCTS = {
   'white-knit': {
     name: 'Cream Waffle Knit',
     price: 240,
-    images: ['../pic/white-knit1.png'],
+    images: ['../pic/optimized/white-knit1.webp'],
     description: 'A chunky cream sweater with a waffle texture and a round neck. Soft, warm and easy to pair with almost anything.',
     details: [['Material', 'SAMPLE: acrylic wool blend'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: hand wash, dry flat']],
     set: ['Cream knit sweater', 'Cream drawstring trousers'],
@@ -95,7 +95,7 @@ window.PRODUCTS = {
   'navy-half-zip': {
     name: 'Navy Half-Zip',
     price: 265,
-    images: ['../pic/half-zip1.png'],
+    images: ['../pic/optimized/half-zip1.webp'],
     description: 'A soft navy fleece pullover with a half zip and stand collar. Smart enough to wear over a shirt and tie.',
     details: [['Material', 'SAMPLE: fleece'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Navy half-zip', 'Patterned tie and shirt', 'Cream trousers'],
@@ -110,7 +110,7 @@ window.PRODUCTS = {
   'camo-puffer': {
     name: 'Camo Puffer Jacket',
     price: 450,
-    images: ['../pic/puffer1.png'],
+    images: ['../pic/optimized/puffer1.webp'],
     description: 'A warm hooded puffer in dark camo with a white chest stripe. Built for cold days, with a bold sporty look.',
     details: [['Material', 'SAMPLE: nylon shell, polyester fill'], ['Fit', 'Regular'], ['Care', 'SAMPLE: machine wash gentle']],
     set: ['Camo puffer jacket', 'White turtleneck', 'Cream trousers'],
